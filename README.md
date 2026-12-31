@@ -13,6 +13,14 @@ A blue butterfly waits above a road of floating stones. Choose Lumi or Rowan, wa
 
 The road covers **67 events** across all twelve months of 2026. Among them are 46 AI stories and five Starship flights. The last 27 stones stand closer together as December speeds up. [Sources and dates](SOURCES.md) explain the selections and the time zones around the solstice.
 
+## Beyond the gate · 2027
+
+Each time the game loads, one of four cities awaits you. Explore Meridian Bay, Pearl Strait, Eden Heights or Helios Arc. Look over the cliff to follow the riverside tram. Press **V** to turn to the next district, **F** to face the skyline again, or **H** for an unobstructed view.
+
+**[Visit the New Year’s Wish Wall](https://andylionking.github.io/every-step-counts-2026/?wishes=1#2027)** · After the reveal, tap the hologram or press **E**. Leave a wish or a drawing for someone arriving in another city. All four cities share the same public wall on GitHub Pages. Use a nickname and leave out private information. You can withdraw your own wish using the same browser. Offline wishes stay on this device.
+
+每次载入，门后的终点会从子午湾、星珠海峡、云森城和日曜星环中随机选取一座。抵达后，点击悬崖上的全息面板或按 **E** 写下新年祝福。在线版四城共用一面公开祝福墙。按 **V** 转向其他街区，按 **F** 回正，按 **H** 隐藏界面和投影。离线版只在本机保存祝福，可点击「前往在线祝福墙」参与公开留言。
+
 ## Two ways to travel
 
 - **Story Path** · Press **E** or select a nearby stone. Read its story and choose **Build the next stretch** to raise the road ahead. The blue butterfly guides you to the next unread stone.
