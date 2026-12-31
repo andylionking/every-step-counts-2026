@@ -1,6 +1,10 @@
 # 2026–2027 · Every Step Counts
 ### 每一步都算数
 
+[**Play in your browser**](https://andylionking.github.io/every-step-counts-2026/)　·　[Walk through December](https://andylionking.github.io/every-step-counts-2026/#december)　·　[Winter solstice](https://andylionking.github.io/every-step-counts-2026/#solstice)
+
+![Lumi on the sky road at dawn](lumi.jpg)
+
 A blue butterfly waits above a road of floating stones. Choose Lumi or Rowan, walk through a year of illustrated memories, and leave a handwritten mark on the one you want to remember.
 
 **Play offline** · Download `index.html` and open the saved file in a WebGL 2 browser. Chrome or Edge with hardware acceleration works well. The game includes its artwork, fonts, music and voices. Opening an event’s source takes you to an external site.
@@ -13,6 +17,7 @@ The road covers **67 events** across all twelve months of 2026. Among them are 4
 
 - **Story Path** · Press **E** or select a nearby stone. Read its story and choose **Build the next stretch** to raise the road ahead. The blue butterfly guides you to the next unread stone.
 - **Free Walk** · Start with the whole road open. The traveler walks automatically. Select the butterfly or press **R** to pause and resume. The two modes save separate positions and share your reading history.
+- **Revisit a memory** · In either mode, press **B** or tap the curved arrow to turn around. Walk back with **W** and press **E**, or click a painted stone. Press **J** to revisit a stop from your journal. Free Walk remembers the stones you passed even if you skipped them. Reading a stone again keeps your unlocked path and signatures.
 - **Sign a stone** · Select **Leave a message**, enter a nickname, write a message or draw a mark, then choose **Sign the stone**. Use a playful signature and keep personal information private.
 - **At the gate** · Walk up to the door and press **E**. Save the ending for your own journey.
 
@@ -20,6 +25,7 @@ The road covers **67 events** across all twelve months of 2026. Among them are 4
 | --- | --- |
 | Walk, run, jump | WASD or arrow keys, hold Shift, Space |
 | Look around, zoom | Drag, scroll |
+| Turn around, face forward | B or the curved arrow, F |
 | Read or interact | E or click |
 | Auto-walk, travel journal | R, J |
 | Reset camera, hide or show controls | F, H |
@@ -34,9 +40,12 @@ The road covers **67 events** across all twelve months of 2026. Among them are 4
 
 | Edition | Progress | Messages and signatures |
 | --- | --- | --- |
-| Standalone file or static website | This browser | This browser only |
+| [Official GitHub Pages game](https://andylionking.github.io/every-step-counts-2026/) | This browser | Public to all players on the same stone |
+| Downloaded HTML or another static host | This browser | This browser only |
 | Local server | This browser | Shared by browsers connecting to this server on the same computer |
 | Trusted LAN | Each player's browser | Everyone with a valid invitation to this server |
+
+On the official site, select **Leave a message** and then **Post publicly**. Your nickname, text and drawing will be public. Use a doodle and avoid personal information. The board refreshes automatically. **Earlier notes** loads 30 more at a time. To withdraw a note, choose **Remove my note** and confirm in the same browser. Clearing its site data removes your ability to withdraw that note but does not delete public messages.
 
 A static host needs only `index.html`. Clearing browser data, moving a saved file or changing browsers can separate you from your progress and private notes. **Start over** resets both routes on this browser and keeps submitted notes. Offline notes stay separate from server notes.
 
@@ -57,6 +66,7 @@ The LAN server uses HTTP. Keep its port off the public internet, and keep the in
 - **查看模型**　选角页展示手绘立绘。点「查看模型」进入实时三维场景。点「面部特写」拉近镜头，左右拖动旋转，上下拖动改变俯仰角，双击复位。名字两侧的箭头切换角色，点动作名依次查看待机、奔跑、惊喜和微笑。
 - **故事模式**　按 E 或点附近的碑，阅读后点「铺开下一段路」。点蓝蝶可跟随它到下一块碑。直接关闭阅读页会保留未读状态。
 - **漫游通关**　整条路已经铺好，出发后自动前进。点蝴蝶或按 R 暂停或继续。两种模式各自保存位置，共用已读记录。
+- **折返回看**　两种模式都能按 B 或点右下角的回转箭头转身，按 W 沿原路走回去。点石碑或按 E 重读，按 J 打开旅人手记可直接回到之前的事件。漫游时走过但没读的石碑也会保留。重复阅读不重复计数，已铺的路和签名都保留。按 F 恢复朝向大门的视角。
 - **留言与签名**　在阅读页点「留言与签名」，输入昵称后可写留言、画签名，或两者都写。点「刻在石碑上」提交。请用昵称与涂鸦，避免留下私人联系方式或真实签名。
 - **推门**　走到路的尽头，按 E 或点「推开大门」。
 
@@ -77,7 +87,8 @@ The LAN server uses HTTP. Keep its port off the public internet, and keep the in
 
 ### 存档与共享
 
-- 独立文件和静态网站把进度、留言保存在当前浏览器。换浏览器、移动文件、清理网站数据或使用隐私窗口都可能影响存档。离线留言不会自动送往共享服务。「重新启程」会清除两条路线的进度，保留已提交的留言。
+- [GitHub 在线版](https://andylionking.github.io/every-step-counts-2026/)中，点「公开留言」后，所有玩家都能看到同一块碑上的昵称、文字和手绘图案。请用昵称和涂鸦，不要填写真实签名或私人信息。页面会自动刷新，点「查看更早留言」每次加载 30 条。可在原浏览器点击「撤回我的留言」并确认。清理网站数据后会失去撤回凭据，公开留言仍会保留。
+- 下载的独立 HTML 或其他自建静态网站把进度、留言保存在当前浏览器。换浏览器、移动文件、清理网站数据或使用隐私窗口都可能影响存档。离线留言不会自动送往共享服务。「重新启程」会清除两条路线的进度，保留已提交的留言。
 - Windows x64 用户解压整个便携包，双击 `Start-LAN.cmd`，保留命令窗口。把窗口中的内网地址连同 `#` 后的邀请串完整发给同一可信局域网的朋友。若有多个地址，选择与其他玩家处于同一网段的地址。127.0.0.1 仅供本机访问。各自独立行走，打开同一块碑时可以看到彼此的留言和笔迹。
 - `Start-Local.cmd` 仅监听本机。同一目录的本机版、局域网版共用 `save/ink.sqlite`。先按 Ctrl+C 停止服务再备份。每次重启服务都会更换邀请串。
 - 共享服务使用 HTTP，持有有效链接的人可以读写留言。请勿将端口映射到公网或公开邀请串及留言库。网络隔离和防火墙可能影响连接，程序不会更改防火墙。
